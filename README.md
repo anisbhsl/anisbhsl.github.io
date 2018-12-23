@@ -1,2 +1,1 @@
-# Welcome to techguffadi
-# This site is under construction
+# Welcome to anish.info.np
